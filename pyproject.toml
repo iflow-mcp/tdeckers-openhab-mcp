@@ -3,7 +3,7 @@ requires = ["hatchling"]
 build-backend = "hatchling.build"
 
 [project]
-name = "openhab-mcp"
+name = "iflow-mcp_tdeckers-openhab-mcp"
 version = "0.1.0"
 description = "An MCP server that interacts with openHAB instances via REST API"
 authors = [
@@ -42,7 +42,7 @@ dev = [
 ]
 
 [project.scripts]
-openhab-mcp = "openhab_mcp_server:main"
+iflow-mcp_tdeckers-openhab-mcp = "openhab_mcp_server:main"
 
 [tool.hatch.build.targets.wheel]
 packages = ["."]
